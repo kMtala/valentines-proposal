@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To My Valentine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+   
+    <!-- Hidden Triggers -->
+    <input type="checkbox" id="celebrate" hidden>
+    <input type="checkbox" id="maybe-trigger" hidden>
+
+    <header>
+        <i class="fas fa-heart header-heart"></i>
+        <h1>To My Valentine...</h1>
+    </header>
+
+    <div class="container">
+        <section class="secret-message">
+            <input type="checkbox" id="open-envelope" hidden>
+            <div class="envelope-container">
+                <div class="envelope">
+                    <div class="front flap"></div>
+                    <div class="front pocket"></div>
+                    <div class="letter">
+                        <p class="handwriting">For You...</p>
+                    </div>
+                    <label for="open-envelope" class="seal">
+                        <i class="fas fa-heart"></i>
+                    </label>
+                </div>
+            </div>
+            <h2>A Secret Message</h2>
+            <p class="subtitle">Tap the seal to open your letter</p>
+
+            <div class="message-modal">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <span class="lock-text"><i class="fas fa-lock"></i> SECRET MESSAGE</span>
+                        <button class="share-btn"><i class="fas fa-share-alt"></i> Share</button>
+                    </div>
+
+                    <div class="gold-card">
+                        <div class="card-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h2 class="handwriting-title">My Dearest<br>Valentine,</h2>
+                        <p class="handwriting-body">
+                            From the moment our paths first crossed, my heart knew it had found something extraordinary. Every laugh we share, every quiet moment, and every dream we build together feels like a beautiful dream I never want to wake up from.
+                            <br><br>
+                            Love,<br>Elys
+                        </p>
+                        <i class="fas fa-leaf watermark"></i>
+                    </div>
+
+         
+                    <div class="modal-footer">
+                        <label for="open-envelope" class="close-btn">
+                            <i class="fas fa-times"></i>
+                        </label>
+                        <span class="close-text">CLOSE MESSAGE</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="memories">
+            <h2><i class="fas fa-images"></i> Our Sweetest Memories</h2>
+    
+            <input type="radio" name="slider" id="s1" checked>
+            <input type="radio" name="slider" id="s2">
+            <input type="radio" name="slider" id="s3">
+            <input type="radio" name="slider" id="s4">
+            <input type="radio" name="slider" id="s5">
+
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide">
+                        <div class="memory-item">
+                            <div class="circle-frame">
+                                <img src="p1.jpg" alt="Memory 1">
+                            </div>
+                           
+                        </div>
+                        <label for="s2" class="arrow-next"><i class="fas fa-chevron-right"></i></label>
+                    </div>
+                    <div class="slide">
+                        <div class="memory-item">
+                            <div class="circle-frame">
+                                <img src="p2.jpg" alt="Memory 2">
+                            </div>
+          
+                        </div>
+                        <label for="s3" class="arrow-next"><i class="fas fa-chevron-right"></i></label>
+                    </div>
+                    <div class="slide">
+                        <div class="memory-item">
+                            <div class="circle-frame">
+                                <img src="p3.jpg" alt="Memory 3">
+                            </div>
+         
+                        </div>
+                        <label for="s4" class="arrow-next"><i class="fas fa-chevron-right"></i></label>
+                    </div>
+                    <div class="slide">
+                        <div class="memory-item">
+                            <div class="circle-frame">
+                                <img src="p4.jpg" alt="Memory 4">
+                            </div>
+           
+                        </div>
+                        <label for="s5" class="arrow-next"><i class="fas fa-chevron-right"></i></label>
+                    </div>
+                    <div class="slide">
+                        <div class="memory-item">
+                            <div class="circle-frame">
+                                <img src="p5.jpg" alt="Memory 5">
+                            </div>
+   
+                        </div>
+                        <label for="s1" class="arrow-next"><i class="fas fa-chevron-right"></i></label>
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <label for="s1" class="nav-dot"></label>
+                    <label for="s2" class="nav-dot"></label>
+                    <label for="s3" class="nav-dot"></label>
+                    <label for="s4" class="nav-dot"></label>
+                    <label for="s5" class="nav-dot"></label>
+                </div>
+            </div>
+        </section>
+
+        <section class="journey">
+            <h2><i class="fas fa-paper-plane"></i> Our Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="icon-box red"><i class="fas fa-calendar-alt"></i></div>
+                    <div class="content">
+                        <h3>Where It Started</h3>
+                        <span class="date">September 20th, 2021</span>
+                        <p>That first glance that changed everything.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="icon-box pink"><i class="fas fa-heart"></i></div>
+                    <div class="content">
+                        <h3>Falling Deeper</h3>
+                        <span class="date">January 14th, 2022</span>
+                        <p>Sharing dreams under the starlit sky.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="icon-box yellow"><i class="fas fa-star"></i></div>
+                    <div class="content">
+                        <h3>Our Future</h3>
+                        <span class="date">Today</span>
+                        <p>The best is yet to come, together.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="cta-card">
+            <div class="card-content">
+                <i class="fas fa-heart big-heart"></i>
+                <h2>Can you be my<br>Valentine?</h2>
+                <label for="celebrate" class="btn-yes">YES!</label>
+                <label for="maybe-trigger" class="btn-maybe">Maybe...</label>
+            </div>
+        </section>
+
+        <div class="footer-decor">
+            <i class="fas fa-gem"></i>
+            <i class="fas fa-heart"></i>
+            <i class="fas fa-gem"></i>
+        </div>
+    </div>
+
+    <div class="hearts-container">
+        <i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i>
+        <i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i>
+        <i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i>
+        <i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i>
+        <i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i>
+        <i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i>
+        <i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i>
+        <i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i>
+    </div>
+
+    <div class="success-message">
+        <div class="success-content">
+            <i class="fas fa-kiss-wink-heart success-icon"></i>
+            <h2>Yay! ❤️</h2>
+            <p>You've made me the happiest person alive!</p>
+            <p class="small">Can't wait to celebrate with you!</p>
+            <label for="celebrate" class="close-success">Close</label>
+        </div>
+    </div>
+
+    <!-- Maybe Message Modal -->
+    <div class="maybe-message">
+        <div class="maybe-content">
+            <i class="fas fa-sad-tear maybe-icon"></i>
+            <h2>Wait a second...</h2>
+            <p>I know I might not be perfect, but I promise to make you smile every single day. Just give us a chance? 🥺</p>
+            <label for="maybe-trigger" class="close-maybe">Okay, I'll think about it ❤️</label>
+        </div>
+    </div>
+
+</body>
+</html>
